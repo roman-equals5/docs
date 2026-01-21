@@ -1,3 +1,3 @@
 # Table of contents
 
-* [Mintlify Starter Kit](README.md)
+* [Mintlify Starter Kit 2](README.md)
